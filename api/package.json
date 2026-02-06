@@ -1,0 +1,11 @@
+{
+  "name": "expense-intake-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "@vercel/blob": "^0.27.0",
+    "formidable": "^3.5.2"
+  }
+}
